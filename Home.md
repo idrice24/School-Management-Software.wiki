@@ -14,12 +14,3 @@
 **### Communication And Social Module**
 **### Cloud Enabled **
 
-**## Details**
-* Staff Module
-
-
-* Admission Module
-
-
-*Report Module
- Each have the posibility to view his/her personal report and can download it in defferent format (pdf, txt, doc, exc etc ).
