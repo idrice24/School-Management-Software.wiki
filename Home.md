@@ -15,7 +15,7 @@
 ### Cloud Enabled 
 
 
-**## Details**
+## Details
 * Staff Module
 
 
@@ -24,4 +24,13 @@
 
 *Report Module
  Each have the posibility to view his/her personal report and can download it in defferent format (pdf, txt, doc, exc etc ).
+## Database configuration 
+Create a MySQL database with the name `springbootdb`and add the credentials to `/resources/application.properties`.  
+The default ones are :
 
+```
+spring.datasource.url=jdbc:mysql://localhost:3306/springbootdb
+spring.datasource.username=root
+spring.datasource.password=
+spring.jpa.hibernate.ddl-auto=update
+```
