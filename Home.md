@@ -25,12 +25,19 @@
 *Report Module
  Each have the posibility to view his/her personal report and can download it in defferent format (pdf, txt, doc, exc etc ).
 ## Database configuration 
-Create a MySQL database with the name `springbootdb`and add the credentials to `/resources/application.properties`.  
+Create a MySQL database with the name `newsms` as your DB name and add the credentials to `/resources/application.properties`.  
 The default ones are :
 
 ```
-spring.datasource.url=jdbc:mysql://localhost:3306/springbootdb
+spring.datasource.url=jdbc:mysql://localhost:3306/newsms
 spring.datasource.username=root
 spring.datasource.password=
 spring.jpa.hibernate.ddl-auto=update
+
 ```
+After You run your Mysql Server..
+````
+after login create the different tables and views for the project.
+`user`, `´role` and `user_role` this is just necessary to create a user and login in to the apps. 
+````
+
