@@ -41,3 +41,9 @@ after login create the different tables and views for the project.
 `user`, `´role` and `user_role` this is just necessary to create a user and login in to the apps. 
 ````
 
+## User Manuel
+````
+the user have just to click on https://idrice24sms.herokuapp.com/ to run the apps online
+after that the user will login if he/she has the email and password, if not they have to create one buy click on registration link
+````
+
